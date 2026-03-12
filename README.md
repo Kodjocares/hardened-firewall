@@ -44,7 +44,7 @@ hardened-firewall/
 
 ### Option A — Static IP Server
 ```bash
-git clone https://github.com/YOUR_USERNAME/hardened-firewall.git
+git clone https://github.com/Kodjocares/hardened-firewall.git
 cd hardened-firewall/static-ip
 
 # Edit configuration at the top of the script
