@@ -12,7 +12,7 @@
 
 ## 📁 Repository Structure
 
-```
+``` 
 hardened-firewall/
 ├── static-ip/
 │   ├── firewall.sh          # Static IP server firewall
