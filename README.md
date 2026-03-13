@@ -55,7 +55,7 @@ sudo bash firewall.sh
 
 ### Option B — VPN / Dynamic IP
 ```bash
-git clone https://github.com/YOUR_USERNAME/hardened-firewall.git
+git clone https://github.com/Kodjocares/hardened-firewall.git
 cd hardened-firewall/vpn-dynamic
 
 # Edit VPN protocol, ports, and subnet
